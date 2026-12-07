@@ -25,7 +25,7 @@ export function MobileMenu({ settings, faceServices, bodyServices, laserServices
     <div className="md:hidden">
       <button
         onClick={() => setOpen(prev => !prev)}
-        className="rounded-sm p-2 text-cream/95 transition-colors hover:text-brand-200"
+        className="rounded-sm p-2 text-ink transition-colors hover:text-brand-700"
         aria-label={open ? 'Close menu' : 'Open menu'}
         aria-expanded={open}
       >
