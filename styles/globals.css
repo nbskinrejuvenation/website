@@ -2,14 +2,14 @@
 @config "../tailwind.config.ts";
 
 :root {
-  --background: 36 50% 96%;
-  --foreground: 24 33% 18%;
-  --primary: 16 37% 46%;
+  --background: 43 41% 97%;
+  --foreground: 29 19% 24%;
+  --primary: 29 17% 47%;
   --primary-foreground: 0 0% 100%;
-  --muted: 34 45% 87%;
-  --muted-foreground: 24 20% 36%;
-  --border: 33 35% 80%;
-  --ring: 16 37% 46%;
+  --muted: 35 42% 90%;
+  --muted-foreground: 32 16% 39%;
+  --border: 34 40% 82%;
+  --ring: 29 17% 47%;
   --font-sans: '';
   --font-display: '';
 }
@@ -46,8 +46,8 @@ body {
 /* Placeholder hero — swap for Nanobanana image via heroImageUrl */
 .hero-placeholder {
   background:
-    linear-gradient(105deg, rgba(250, 246, 240, 0.92) 0%, rgba(250, 246, 240, 0.75) 42%, rgba(250, 246, 240, 0.2) 68%),
-    linear-gradient(135deg, #EDE0CF 0%, #D9BFA0 35%, #C4956A 70%, #A0614A 100%);
+    linear-gradient(105deg, rgba(250, 248, 243, 0.92) 0%, rgba(250, 248, 243, 0.75) 42%, rgba(250, 248, 243, 0.2) 68%),
+    linear-gradient(135deg, #F0E7DA 0%, #E3D3BE 35%, #C5B29A 70%, #8C7763 100%);
 }
 
 /*
@@ -58,9 +58,9 @@ body {
  */
 .hero-fallback {
   background:
-    radial-gradient(118% 88% at 78% 16%, rgba(196, 149, 106, 0.5) 0%, rgba(196, 149, 106, 0) 58%),
-    radial-gradient(64% 56% at 95% 4%, rgba(250, 246, 240, 0.2) 0%, rgba(250, 246, 240, 0) 62%),
-    linear-gradient(160deg, #704432 0%, #493125 45%, #3D2B1F 100%);
+    radial-gradient(118% 88% at 78% 16%, rgba(197, 178, 154, 0.5) 0%, rgba(197, 178, 154, 0) 58%),
+    radial-gradient(64% 56% at 95% 4%, rgba(250, 248, 243, 0.2) 0%, rgba(250, 248, 243, 0) 62%),
+    linear-gradient(160deg, #665443 0%, #493D32 45%, #493D32 100%);
 }
 
 /* Faint concentric rings, faded out behind the text at the bottom. */
@@ -70,7 +70,7 @@ body {
   inset: 0;
   background-image: repeating-radial-gradient(
     circle at 79% 13%,
-    rgba(250, 246, 240, 0.055) 0 1px,
+    rgba(250, 248, 243, 0.055) 0 1px,
     transparent 1px 74px
   );
   -webkit-mask-image: linear-gradient(to top, transparent 24%, #000 74%);
