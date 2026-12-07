@@ -90,7 +90,7 @@ export function HeroSection({
             >
               <source src={heroVideoUrl} type="video/mp4" />
             </video>
-            <div className="absolute inset-0 bg-gradient-to-r from-cream via-cream/95 to-cream/85" />
+            <div className="absolute inset-0 bg-gradient-to-r from-cream/95 via-cream/65 to-cream/10" />
           </>
         ) : showSlideshow ? (
           <>
@@ -116,7 +116,7 @@ export function HeroSection({
                 />
               </motion.div>
             ))}
-            <div className="absolute inset-0 bg-gradient-to-r from-cream via-cream/95 to-cream/85" />
+            <div className="absolute inset-0 bg-gradient-to-r from-cream/95 via-cream/65 to-cream/10" />
           </>
         ) : showImage ? (
           <>
@@ -135,7 +135,7 @@ export function HeroSection({
                 sizes="100vw"
               />
             </motion.div>
-            <div className="absolute inset-0 bg-gradient-to-r from-cream via-cream/95 to-cream/85" />
+            <div className="absolute inset-0 bg-gradient-to-r from-cream/95 via-cream/65 to-cream/10" />
           </>
         ) : (
           <div className="hero-placeholder h-full w-full" aria-hidden="true" />
