@@ -1,6 +1,5 @@
 import Image from 'next/image'
 import Link from 'next/link'
-import { Blob, EucalyptusSprig, LeafBranch } from './AboutIllustrations'
 
 interface Props {
   imageUrl: string
@@ -9,11 +8,6 @@ interface Props {
 export function AboutHero({ imageUrl }: Props) {
   return (
     <section className="relative overflow-hidden bg-sage-200 pb-16 pt-12 md:pb-20 md:pt-16">
-      <LeafBranch className="pointer-events-none absolute -left-6 bottom-0 hidden h-24 w-56 md:block" />
-      <LeafBranch
-        flip
-        className="pointer-events-none absolute -right-6 top-6 hidden h-20 w-48 opacity-60 lg:block"
-      />
 
       <div className="section-container relative grid items-center gap-12 md:grid-cols-[1.1fr_1fr] md:gap-16">
         <div className="text-center md:text-left">
@@ -55,24 +49,16 @@ export function AboutHero({ imageUrl }: Props) {
           </div>
         </div>
 
-        <div className="relative mx-auto w-full max-w-[340px]">
-          <Blob className="absolute -left-10 -top-8 h-[115%] w-[125%] text-sage-300/70" />
-          <EucalyptusSprig className="pointer-events-none absolute -left-12 bottom-4 z-20 h-64 w-24 -rotate-12" />
-          <div className="relative z-10 aspect-[4/5] overflow-hidden rounded-b-2xl rounded-t-full bg-sage-100 shadow-[0_12px_32px_rgba(45,45,35,0.12)] ring-8 ring-sage-50">
+        <div className="relative mx-auto w-full max-w-[480px]">
+          <div className="relative z-10 aspect-[6/5] overflow-hidden rounded-xl bg-sage-100 shadow-[0_12px_32px_rgba(45,45,35,0.12)] ring-8 ring-sage-50">
             <Image
               src={imageUrl}
               alt="Lilian, founder and head therapist of Naturally Beautiful Skin Rejuvenation"
               fill
               priority
-              sizes="340px"
+              sizes="480px"
               className="object-cover object-top"
             />
-          </div>
-          <div className="absolute -right-4 top-10 z-20 flex h-28 w-28 flex-col items-center justify-center rounded-full bg-sage-500 text-center text-white shadow-md md:-right-10">
-            <span className="px-3 text-[9px] font-medium uppercase leading-relaxed tracking-[0.2em]">
-              Beauty comes from inside out
-            </span>
-            <span className="mt-1.5 h-px w-6 bg-white/70" aria-hidden="true" />
           </div>
         </div>
       </div>
