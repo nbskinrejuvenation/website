@@ -10,11 +10,11 @@ interface Props {
 
 export function Footer({ settings }: Props) {
   return (
-    <footer className="border-t border-sand-dark/60 bg-ink text-cream/90">
+    <footer className="border-t border-sand-dark/60 bg-cream-dark text-ink">
       <div className="section-container py-14 md:py-16">
         <div className="grid gap-12 md:grid-cols-3">
           <div>
-            <div className="[&_span]:text-cream [&_span:last-child]:text-cream/50">
+            <div className="[&_span]:text-ink [&_span:last-child]:text-ink-muted">
               <Logo />
             </div>
             <div className="mt-6 flex gap-3">
@@ -24,7 +24,7 @@ export function Footer({ settings }: Props) {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Facebook"
-                  className="rounded-full p-2 text-cream/50 transition-colors hover:bg-cream/10 hover:text-cream"
+                  className="rounded-full p-2 text-ink-muted transition-colors hover:bg-white/60 hover:text-ink"
                 >
                   <Facebook className="h-5 w-5" aria-hidden="true" />
                 </a>
@@ -35,7 +35,7 @@ export function Footer({ settings }: Props) {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Instagram"
-                  className="rounded-full p-2 text-cream/50 transition-colors hover:bg-cream/10 hover:text-cream"
+                  className="rounded-full p-2 text-ink-muted transition-colors hover:bg-white/60 hover:text-ink"
                 >
                   <Instagram className="h-5 w-5" aria-hidden="true" />
                 </a>
@@ -44,7 +44,7 @@ export function Footer({ settings }: Props) {
           </div>
 
           <div>
-            <h3 className="mb-4 text-xs font-medium uppercase tracking-[0.2em] text-cream/40">
+            <h3 className="mb-4 text-xs font-medium uppercase tracking-[0.2em] text-ink-muted">
               Contact
             </h3>
             <address className="space-y-2 text-sm not-italic">
@@ -52,7 +52,7 @@ export function Footer({ settings }: Props) {
                 <p>
                   <a
                     href={`tel:${settings.phone.replace(/\s/g, '')}`}
-                    className="inline-flex items-center gap-2 transition-colors hover:text-cream"
+                    className="inline-flex items-center gap-2 transition-colors hover:text-ink"
                   >
                     <Phone className="h-4 w-4" aria-hidden="true" />
                     {settings.phone}
@@ -60,13 +60,13 @@ export function Footer({ settings }: Props) {
                 </p>
               )}
               {(settings.address || settings.suburb) && (
-                <p className="text-cream/60">{formatFullAddress(settings)}</p>
+                <p className="text-ink-muted">{formatFullAddress(settings)}</p>
               )}
             </address>
           </div>
 
           <div>
-            <h3 className="mb-4 text-xs font-medium uppercase tracking-[0.2em] text-cream/40">
+            <h3 className="mb-4 text-xs font-medium uppercase tracking-[0.2em] text-ink-muted">
               Explore
             </h3>
             <ul className="space-y-2 text-sm" role="list">
@@ -77,7 +77,7 @@ export function Footer({ settings }: Props) {
                 { href: '/book', label: 'Book consultation' },
               ].map(link => (
                 <li key={link.href}>
-                  <Link href={link.href} className="text-cream/70 transition-colors hover:text-cream">
+                  <Link href={link.href} className="text-ink-muted transition-colors hover:text-ink">
                     {link.label}
                   </Link>
                 </li>
@@ -86,7 +86,7 @@ export function Footer({ settings }: Props) {
           </div>
         </div>
 
-        <div className="mt-12 border-t border-cream/10 pt-8 text-center text-xs text-cream/40">
+        <div className="mt-12 border-t border-sand-dark pt-8 text-center text-xs text-ink-muted">
           <p>
             © {new Date().getFullYear()}{' '}
             {settings.business_name ?? 'Naturally Beautiful Skin Rejuvenation'}
