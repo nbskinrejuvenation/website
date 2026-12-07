@@ -55,7 +55,7 @@ export function TreatmentHero({
               priority
               sizes="100vw"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-cream/95 via-cream/80 to-cream/40" />
+            <div className="absolute inset-0 bg-gradient-to-t from-cream via-cream/95 to-cream/85" />
           </>
         ) : (
           // No photograph for this slug yet: a designed dark panel reads as
@@ -84,7 +84,7 @@ export function TreatmentHero({
         </nav>
 
         {showKicker && (
-          <p className="mb-3 text-xs font-semibold uppercase tracking-[0.25em] text-brand-200">
+          <p className="mb-3 text-xs font-semibold uppercase tracking-[0.25em] text-ink-muted">
             {subtitle}
           </p>
         )}
