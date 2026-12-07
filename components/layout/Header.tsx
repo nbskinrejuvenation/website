@@ -14,7 +14,7 @@ export function Header({ settings, servicesByCategory }: Props) {
   const laserServices = servicesByCategory['laser'] ?? []
 
   return (
-    <header className="sticky top-0 z-40 border-b border-sand-dark bg-[#F5EFE9] text-[#51443B] shadow-[0_2px_20px_-4px_rgba(42,38,36,0.08)]">
+    <header className="sticky top-0 z-40 border-b border-sand-dark bg-[#E8DCD0] text-[#51443B] shadow-[0_2px_20px_-4px_rgba(42,38,36,0.08)]">
       <nav
         className="section-container flex h-[4.5rem] items-center justify-between gap-4"
         aria-label="Main navigation"
