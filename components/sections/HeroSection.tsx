@@ -2,6 +2,7 @@
 
 import { type ReactNode, useEffect, useState } from 'react'
 import Link from 'next/link'
+import { Leaf, Sparkles, ShieldCheck, Heart } from 'lucide-react'
 import Image from 'next/image'
 import { motion, useReducedMotion } from 'framer-motion'
 import { heroStagger, kenBurns } from '@/lib/motion/config'
@@ -39,9 +40,10 @@ interface Props {
 }
 
 const TRUST_POINTS = [
-  'Complimentary skin consultation',
-  'Personalised treatment plans',
-  'Natural-looking results',
+  { label: 'Personalised Care', Icon: Leaf },
+  { label: 'Natural-Looking Results', Icon: Sparkles },
+  { label: 'Advanced Technology', Icon: ShieldCheck },
+  { label: 'Trusted & Experienced', Icon: Heart },
 ]
 
 export function HeroSection({
@@ -174,13 +176,13 @@ export function HeroSection({
             variants={reduceMotion ? undefined : heroStagger.item}
           >
             {secondaryCtaLabel && secondaryCtaHref && (
-              <Link href={secondaryCtaHref} className="btn-phone">
+              <Link href={secondaryCtaHref} className="btn-outline order-2">
                 {secondaryCtaLabel}
               </Link>
             )}
             <Link
               href={ctaHref}
-              className="inline-flex items-center justify-center gap-2 rounded-sm bg-brand-500 px-8 py-3.5 text-sm font-medium tracking-wide text-white transition-all duration-300 hover:bg-brand-600 hover:shadow-soft focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-400 focus-visible:ring-offset-2"
+              className="inline-flex items-center justify-center gap-2 rounded-sm bg-brand-500 order-1 px-8 py-3.5 text-sm font-medium tracking-wide text-white transition-all duration-300 hover:bg-brand-600 hover:shadow-soft focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-400 focus-visible:ring-offset-2"
             >
               {ctaLabel}
             </Link>
@@ -195,14 +197,14 @@ export function HeroSection({
           </motion.p>
 
           <motion.ul
-            className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm text-ink-muted"
+            className="mt-6 grid grid-cols-2 gap-3 text-xs text-ink-muted sm:flex sm:flex-wrap"
             variants={reduceMotion ? undefined : heroStagger.item}
             role="list"
           >
-            {TRUST_POINTS.map(point => (
-              <li key={point} className="flex items-center gap-2">
-                <span className="text-brand-600" aria-hidden="true">✓</span>
-                <span>{point}</span>
+            {TRUST_POINTS.map(({ label, Icon }) => (
+              <li key={label} className="flex items-center gap-2">
+                <Icon className="h-5 w-5 shrink-0 text-brand-500" strokeWidth={1.25} aria-hidden="true" />
+                <span>{label}</span>
               </li>
             ))}
           </motion.ul>
