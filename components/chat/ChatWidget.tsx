@@ -136,17 +136,17 @@ export function ChatWidget({ clinicPhone = DEFAULT_PHONE }: ChatWidgetProps) {
           isOpen ? 'scale-100 opacity-100 pointer-events-auto' : 'scale-95 opacity-0 pointer-events-none',
         )}
       >
-        <div className="flex items-center justify-between gap-3 bg-brand-500 px-4 py-3.5">
+        <div className="flex items-center justify-between gap-3 bg-sand-dark px-4 py-3.5">
           <div className="flex items-center gap-2.5">
             <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-brand-300/40">
-              <span className="text-xs font-semibold text-white select-none">NB</span>
+              <span className="text-xs font-semibold text-ink select-none">NB</span>
             </div>
             <div>
-              <p className="text-sm font-semibold leading-tight text-white">Naturally Beautiful</p>
-              <p className="text-xs leading-snug text-brand-100">Ask about treatments or book a free visit</p>
+              <p className="text-sm font-semibold leading-tight text-ink">Naturally Beautiful</p>
+              <p className="text-xs leading-snug text-ink-muted">Ask about treatments or book a free visit</p>
             </div>
           </div>
-          <button onClick={close} aria-label="Close chat" className="rounded-lg p-1.5 text-brand-100 transition-colors hover:bg-brand-400/40 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white">
+          <button onClick={close} aria-label="Close chat" className="rounded-lg p-1.5 text-ink-muted transition-colors hover:bg-brand-400/40 hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white">
             <CloseIcon className="h-4 w-4" />
           </button>
         </div>
@@ -189,7 +189,7 @@ export function ChatWidget({ clinicPhone = DEFAULT_PHONE }: ChatWidgetProps) {
                     )}
                     <div className={cn(
                       'max-w-[82%] whitespace-pre-wrap rounded-2xl px-4 py-3 text-sm leading-relaxed',
-                      m.role === 'user' ? 'rounded-br-sm bg-brand-500 text-white' : 'rounded-bl-sm bg-white text-ink shadow-card',
+                      m.role === 'user' ? 'rounded-br-sm bg-sand-dark text-ink' : 'rounded-bl-sm bg-white text-ink shadow-card',
                     )}>
                       {textContent}
                     </div>
@@ -213,7 +213,7 @@ export function ChatWidget({ clinicPhone = DEFAULT_PHONE }: ChatWidgetProps) {
             aria-label="Type your question"
             className="flex-1 rounded-xl bg-cream px-3.5 py-3 text-base text-ink placeholder:text-ink-faint outline-none transition-shadow focus:ring-2 focus:ring-brand-300 disabled:opacity-60"
           />
-          <button type="submit" disabled={isLoading || !input.trim()} aria-label="Send message" className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-brand-500 text-white transition-colors hover:bg-brand-600 disabled:pointer-events-none disabled:opacity-40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-400">
+          <button type="submit" disabled={isLoading || !input.trim()} aria-label="Send message" className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-sand-dark text-ink transition-colors hover:bg-brand-300 disabled:pointer-events-none disabled:opacity-40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-400">
             <SendIcon className="h-4 w-4" />
           </button>
         </form>
@@ -226,7 +226,7 @@ export function ChatWidget({ clinicPhone = DEFAULT_PHONE }: ChatWidgetProps) {
           aria-expanded={isOpen}
           className={cn(
             'relative flex items-center justify-center rounded-full shadow-soft',
-            'bg-brand-500 text-white transition-all duration-300 hover:bg-brand-600',
+            'bg-sand-dark text-ink transition-all duration-300 hover:bg-brand-300',
             'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-400 focus-visible:ring-offset-2',
             isOpen ? 'h-14 w-14' : 'h-16 gap-2 pl-3 pr-5',
           )}
@@ -244,7 +244,7 @@ export function ChatWidget({ clinicPhone = DEFAULT_PHONE }: ChatWidgetProps) {
             </>
           )}
           {!hasOpened && !isOpen && (
-            <span className="absolute -right-0.5 -top-0.5 h-3.5 w-3.5 animate-pulse rounded-full bg-rose-400 ring-2 ring-white" />
+            <span className="absolute -right-0.5 -top-0.5 h-3.5 w-3.5 animate-pulse rounded-full bg-brand-400 ring-2 ring-white" />
           )}
         </button>
       </div>
