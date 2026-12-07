@@ -180,7 +180,7 @@ export function HeroSection({
             )}
             <Link
               href={ctaHref}
-              className="inline-flex items-center justify-center gap-2 rounded-sm bg-sand-dark px-8 py-3.5 text-sm font-medium tracking-wide text-ink transition-all duration-300 hover:bg-brand-300 hover:shadow-soft focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-400 focus-visible:ring-offset-2"
+              className="inline-flex items-center justify-center gap-2 rounded-sm bg-brand-500 px-8 py-3.5 text-sm font-medium tracking-wide text-white transition-all duration-300 hover:bg-brand-600 hover:shadow-soft focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-400 focus-visible:ring-offset-2"
             >
               {ctaLabel}
             </Link>
