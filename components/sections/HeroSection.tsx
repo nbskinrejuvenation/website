@@ -90,7 +90,7 @@ export function HeroSection({
             >
               <source src={heroVideoUrl} type="video/mp4" />
             </video>
-            <div className="absolute inset-0 bg-gradient-to-r from-cream/95 via-cream/80 to-cream/30" />
+            <div className="absolute inset-0 bg-gradient-to-r from-cream via-cream/95 to-cream/85" />
           </>
         ) : showSlideshow ? (
           <>
@@ -116,7 +116,7 @@ export function HeroSection({
                 />
               </motion.div>
             ))}
-            <div className="absolute inset-0 bg-gradient-to-r from-cream/95 via-cream/80 to-cream/30" />
+            <div className="absolute inset-0 bg-gradient-to-r from-cream via-cream/95 to-cream/85" />
           </>
         ) : showImage ? (
           <>
@@ -135,7 +135,7 @@ export function HeroSection({
                 sizes="100vw"
               />
             </motion.div>
-            <div className="absolute inset-0 bg-gradient-to-r from-cream/95 via-cream/80 to-cream/30" />
+            <div className="absolute inset-0 bg-gradient-to-r from-cream via-cream/95 to-cream/85" />
           </>
         ) : (
           <div className="hero-placeholder h-full w-full" aria-hidden="true" />
@@ -180,7 +180,7 @@ export function HeroSection({
             )}
             <Link
               href={ctaHref}
-              className="inline-flex items-center justify-center gap-2 rounded-sm bg-brand-600 px-8 py-3.5 text-sm font-medium tracking-wide text-cream transition-all duration-300 hover:bg-brand-700 hover:shadow-soft focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-400 focus-visible:ring-offset-2"
+              className="inline-flex items-center justify-center gap-2 rounded-sm bg-sand-dark px-8 py-3.5 text-sm font-medium tracking-wide text-ink transition-all duration-300 hover:bg-brand-300 hover:shadow-soft focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-400 focus-visible:ring-offset-2"
             >
               {ctaLabel}
             </Link>
