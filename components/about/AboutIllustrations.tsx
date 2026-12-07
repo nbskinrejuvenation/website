@@ -18,10 +18,10 @@ export function LeafBranch({ className = '', flip = false }: ArtProps) {
       className={`${className} ${flip ? '-scale-x-100' : ''}`}
     >
       <g opacity=".7">
-        <path d="M0 82C60 70 106 46 166 6" fill="none" stroke="#7D8B72" strokeWidth="2" />
+        <path d="M0 82C60 70 106 46 166 6" fill="none" stroke="#A0614A" strokeWidth="2" />
         <path
           d="M42 68C26 44 26 24 35 8c20 14 27 34 7 60ZM78 54C65 30 70 12 84 0c15 18 14 38-6 54ZM115 37c-7-22 2-35 18-42 8 19 2 34-18 42ZM149 20c0-17 10-27 25-29 3 16-6 27-25 29Z"
-          fill="#9EAA95"
+          fill="#C4956A"
         />
       </g>
     </svg>
@@ -49,7 +49,7 @@ export function EucalyptusSprig({ className = '', flip = false }: ArtProps) {
       <path
         d="M60 296C66 240 52 190 60 140S56 50 58 6"
         fill="none"
-        stroke="#7D8B72"
+        stroke="#A0614A"
         strokeWidth="2"
         strokeLinecap="round"
       />
@@ -60,12 +60,12 @@ export function EucalyptusSprig({ className = '', flip = false }: ArtProps) {
             cy={cy}
             rx={r}
             ry={r * 0.82}
-            fill={i % 2 ? '#A8B19E' : '#9EAA95'}
+            fill={i % 2 ? '#D9BFA0' : '#C4956A'}
             opacity=".85"
           />
           <path
             d={`M${cx - r * 0.7} ${cy}H${cx + r * 0.7}`}
-            stroke="#7D8B72"
+            stroke="#A0614A"
             strokeWidth="1"
             opacity=".6"
           />
@@ -96,7 +96,7 @@ function LineIcon({ children }: { children: React.ReactNode }) {
       viewBox="0 0 48 48"
       className="h-8 w-8"
       fill="none"
-      stroke="#28332D"
+      stroke="#3D2B1F"
       strokeWidth="1.5"
       strokeLinecap="round"
       strokeLinejoin="round"
