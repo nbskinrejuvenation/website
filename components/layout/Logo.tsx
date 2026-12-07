@@ -1,18 +1,3 @@
 import Link from 'next/link'
-
-interface Props {
-  businessName?: string
-  variant?: 'default' | 'light'
-}
-
-export function Logo({ variant = 'default' }: Props) {
-  return (
-    <Link href="/" aria-label="Naturally Beautiful Skin Rejuvenation — home" className={`inline-flex shrink-0 items-center gap-2 transition-opacity hover:opacity-80 ${variant === 'light' ? 'text-cream' : 'text-ink-muted'}`}>
-      <span className="font-sans text-4xl font-light leading-none tracking-[-0.09em]" aria-hidden="true">NB</span>
-      <span className="border-l border-current pl-2">
-        <span className="block font-sans text-xs font-normal tracking-wide">Naturally Beautiful</span>
-        <span className="mt-1 block text-[8px] uppercase tracking-[0.18em]">Skin Rejuvenation</span>
-      </span>
-    </Link>
-  )
-}
+interface Props { businessName?: string; variant?: 'default' | 'light' }
+export function Logo(_props: Props) { return <Link href="/" aria-label="Naturally Beautiful Skin Rejuvenation — home" className="inline-flex shrink-0"><img src="data:image/webp;base64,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" alt="Naturally Beautiful Skin Rejuvenation" width={300} height={108} className="h-14 w-auto object-contain" /></Link> }
