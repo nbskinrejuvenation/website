@@ -43,7 +43,7 @@ export function Logo({ variant = 'default' }: Props) {
         width={500}
         height={171}
         priority
-        className="h-14 w-auto object-contain transition-opacity hover:opacity-80"
+        className="h-14 w-auto object-contain transition-opacity hover:opacity-80" style={{ filter: 'brightness(0) saturate(100%) invert(27%) sepia(13%) saturate(700%) hue-rotate(342deg) brightness(94%) contrast(88%)' }}
       />
     </Link>
   )
