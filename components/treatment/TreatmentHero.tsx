@@ -55,7 +55,7 @@ export function TreatmentHero({
               priority
               sizes="100vw"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-ink/85 via-ink/40 to-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-t from-cream/95 via-cream/80 to-cream/40" />
           </>
         ) : (
           // No photograph for this slug yet: a designed dark panel reads as
@@ -67,18 +67,18 @@ export function TreatmentHero({
 
       <div className={`section-container relative z-10 ${compact ? 'pb-6 pt-24' : 'pb-16 pt-28'}`}>
         <nav
-          className={`${compact ? 'mb-3' : 'mb-6'} flex items-center gap-1 text-xs text-cream/50`}
+          className={`${compact ? 'mb-3' : 'mb-6'} flex items-center gap-1 text-xs text-ink-muted`}
           aria-label="Breadcrumb"
         >
           {[{ label: 'Home', href: '/' }, ...breadcrumb].map(crumb => (
             <Fragment key={crumb.href}>
-              <Link href={crumb.href} className="transition-colors hover:text-cream">
+              <Link href={crumb.href} className="transition-colors hover:text-ink">
                 {crumb.label}
               </Link>
               <ChevronRight className="h-3 w-3" aria-hidden="true" />
             </Fragment>
           ))}
-          <span className="text-cream/80" aria-current="page">
+          <span className="text-ink" aria-current="page">
             {title}
           </span>
         </nav>
@@ -89,19 +89,19 @@ export function TreatmentHero({
           </p>
         )}
 
-        <h1 className="font-display text-3xl font-light text-cream md:text-4xl lg:text-5xl">
+        <h1 className="font-display text-3xl font-light text-ink md:text-4xl lg:text-5xl">
           {title}
         </h1>
 
         {summary && (
-          <p className="mt-4 max-w-xl font-display text-xl font-light leading-snug text-cream/85 md:text-2xl">
+          <p className="mt-4 max-w-xl font-display text-xl font-light leading-snug text-ink md:text-2xl">
             {summary}
           </p>
         )}
 
         {priceFrom != null && (
-          <p className="mt-6 text-sm text-cream/70">
-            <span className="font-semibold text-cream">From ${priceFrom}</span>
+          <p className="mt-6 text-sm text-ink-muted">
+            <span className="font-semibold text-ink">From ${priceFrom}</span>
             {packNote && <span> · {packNote}</span>}
           </p>
         )}
@@ -114,7 +114,7 @@ export function TreatmentHero({
           ) : null}
           <Link
             href="/book"
-            className={bookOnlineUrl ? 'btn-outline border-cream/40 text-cream hover:bg-cream/10' : 'btn-primary'}
+            className={bookOnlineUrl ? 'btn-outline border-brand-400 text-ink hover:bg-white/60' : 'btn-primary'}
           >
             Book free consultation
           </Link>
