@@ -45,9 +45,7 @@ body {
 
 /* Placeholder hero — swap for Nanobanana image via heroImageUrl */
 .hero-placeholder {
-  background:
-    linear-gradient(105deg, rgba(250, 248, 243, 0.92) 0%, rgba(250, 248, 243, 0.75) 42%, rgba(250, 248, 243, 0.2) 68%),
-    linear-gradient(135deg, #F0E7DA 0%, #E3D3BE 35%, #C5B29A 70%, #8C7763 100%);
+  background: linear-gradient(105deg, #FAF8F3, #F0E7DA);
 }
 
 /*
@@ -57,10 +55,7 @@ body {
  * second overlay on top. The bloom top-right echoes the light-based treatments.
  */
 .hero-fallback {
-  background:
-    radial-gradient(118% 88% at 78% 16%, rgba(197, 178, 154, 0.5) 0%, rgba(197, 178, 154, 0) 58%),
-    radial-gradient(64% 56% at 95% 4%, rgba(250, 248, 243, 0.2) 0%, rgba(250, 248, 243, 0) 62%),
-    linear-gradient(160deg, #FAF8F3 0%, #F0E7DA 55%, #E3D3BE 100%);
+  background: linear-gradient(105deg, #FAF8F3, #F0E7DA);
 }
 
 /* Faint concentric rings, faded out behind the text at the bottom. */
@@ -79,9 +74,9 @@ body {
 
 @layer components {
   .btn-primary {
-    @apply inline-flex items-center justify-center gap-2 rounded-sm bg-brand-500 px-8 py-3.5
-           text-sm font-medium tracking-wide text-white
-           transition-all duration-300 hover:bg-brand-600 hover:shadow-soft
+    @apply inline-flex items-center justify-center gap-2 rounded-sm bg-sand-dark px-8 py-3.5
+           text-sm font-medium tracking-wide text-ink
+           transition-all duration-300 hover:bg-brand-300 hover:shadow-soft
            focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-400 focus-visible:ring-offset-2
            disabled:pointer-events-none disabled:opacity-50;
   }
@@ -112,3 +107,10 @@ body {
     @apply text-xs font-medium uppercase tracking-[0.2em] text-brand-600;
   }
 }
+
+/* Public site: keep large colour surfaces light, including legacy dark utility backgrounds. */
+body :is(header, footer, main, section, aside):is([class~="bg-ink"],[class~="bg-brand-600"],[class~="bg-brand-700"],[class~="bg-brand-800"],[class~="bg-brand-900"],[class~="bg-brand-950"],[class~="bg-sage-600"],[class~="bg-sage-700"],[class~="bg-sage-800"],[class~="bg-sage-900"]) {
+  background-color: #F0E7DA;
+  color: #493D32;
+}
+body :is(header, footer, main, section, aside):is([class~="bg-ink"],[class~="bg-brand-600"],[class~="bg-brand-700"],[class~="bg-brand-800"],[class~="bg-brand-900"],[class~="bg-brand-950"],[class~="bg-sage-600"],[class~="bg-sage-700"],[class~="bg-sage-800"],[class~="bg-sage-900"]) :is(h1,h2,h3,p,nav) { color: #493D32; }
