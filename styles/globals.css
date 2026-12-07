@@ -52,15 +52,15 @@ body {
 
 /*
  * Page hero with no photograph. Separate from .hero-placeholder above, which
- * washes a light section in cream — this one is a deliberately dark title panel
- * so a cream headline and breadcrumb keep their contrast without needing a
+ * washes a light section in cream — this one is a light beige title panel
+ * so a dark headline and breadcrumb keep their contrast without needing a
  * second overlay on top. The bloom top-right echoes the light-based treatments.
  */
 .hero-fallback {
   background:
     radial-gradient(118% 88% at 78% 16%, rgba(197, 178, 154, 0.5) 0%, rgba(197, 178, 154, 0) 58%),
     radial-gradient(64% 56% at 95% 4%, rgba(250, 248, 243, 0.2) 0%, rgba(250, 248, 243, 0) 62%),
-    linear-gradient(160deg, #665443 0%, #493D32 45%, #493D32 100%);
+    linear-gradient(160deg, #FAF8F3 0%, #F0E7DA 55%, #E3D3BE 100%);
 }
 
 /* Faint concentric rings, faded out behind the text at the bottom. */
@@ -94,9 +94,9 @@ body {
   }
 
   .btn-phone {
-    @apply inline-flex items-center justify-center gap-2 rounded-sm bg-ink px-8 py-3.5
-           text-sm font-medium tracking-wide text-cream
-           transition-all duration-300 hover:bg-brand-800 hover:shadow-soft
+    @apply inline-flex items-center justify-center gap-2 rounded-sm bg-sand px-8 py-3.5
+           text-sm font-medium tracking-wide text-ink
+           transition-all duration-300 hover:bg-sand-dark hover:shadow-soft
            focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ink focus-visible:ring-offset-2;
   }
 
